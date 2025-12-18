@@ -1,6 +1,6 @@
 <template>
   <div class="container">
-    <h1>📚 Library Books</h1>
+    <h1>Library Books</h1>
 
     <p v-if="loading">Loading books...</p>
     <p v-if="error" class="error">{{ error }}</p>
